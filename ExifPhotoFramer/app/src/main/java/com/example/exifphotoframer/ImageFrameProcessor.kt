@@ -222,8 +222,8 @@ object ImageFrameProcessor {
             canvas.drawBitmap(decodedBitmap, null, destRect, photoPaint)
 
             // Crisp 1px inner hairline border around photo edge
-            val hairlinePaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
-                style = Paint.Style.STROKE
+           val hairlinePaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
+                this.style = Paint.Style.STROKE
                 strokeWidth = (baseUnit * 0.0012f).coerceAtLeast(1f)
                 color = if (colors.isDark) Color.argb(40, 255, 255, 255) else Color.argb(28, 0, 0, 0)
             }
